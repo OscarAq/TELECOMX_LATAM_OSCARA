@@ -1,0 +1,23 @@
+# TelecomX LATAM - Análisis de Evasión de Clientes
+
+Este proyecto realiza un análisis exploratorio y descriptivo sobre la evasión de clientes en una empresa de telecomunicaciones de LATAM. El flujo incluye:
+
+- Extracción de datos desde una API pública.
+- Limpieza, transformación y estandarización de los datos.
+- Análisis descriptivo y visualización de patrones de evasión.
+- Informe final con hallazgos y recomendaciones.
+
+## Uso
+
+1. Abre el archivo `TelecomX_LATAM.ipynb` en Jupyter Notebook o VS Code.
+2. Ejecuta las celdas en orden para reproducir el análisis.
+3. Consulta el informe final para recomendaciones y próximos pasos.
+
+## Requisitos
+
+- Python 3.8+
+- pandas, matplotlib, seaborn, requests
+
+## Diccionario de datos
+
+Consulta el archivo `TelecomX_diccionario.md` para detalles de las variables del dataset.
